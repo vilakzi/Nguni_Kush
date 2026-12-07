@@ -66,4 +66,3 @@ This is the project backlog for engineering quality follow-ups that do not block
 - New engineering follow-ups should have an identifier, state, scope, and observable acceptance condition.
 - When a change resolves an item, link its evidence (tests, screenshots, or documented review) and mark it complete; do not delete the history of a known issue without recording the resolution.
 - Product, legal, data, and commercial blockers remain tracked in `docs/OPEN_CLIENT_DECISIONS.md`, not reclassified as engineering defaults here.
-
